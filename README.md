@@ -4,9 +4,9 @@ I work with awesome people at [Weburz](https://github.com/weburz) to create usef
 
 #### 👷 What I'm working on
 
-- [weburz/burzblog](https://github.com/weburz/burzblog) — The Burz Blog (4 days ago)
-- [weburz/terox-templates](https://github.com/weburz/terox-templates) — Templates monorepo for Terox (4 days ago)
-- [sagar-kap/sagarkapoor](https://github.com/sagar-kap/sagarkapoor) — Personal Blog on NuxtJS (6 days ago)
+- [weburz/burzblog](https://github.com/weburz/burzblog) — The Burz Blog (5 days ago)
+- [weburz/terox-templates](https://github.com/weburz/terox-templates) — Templates monorepo for Terox (5 days ago)
+- [sagar-kap/sagarkapoor](https://github.com/sagar-kap/sagarkapoor) — Personal Blog on NuxtJS (1 week ago)
 - [devhaver/kabbalahindia.com](https://github.com/devhaver/kabbalahindia.com) — This is the landing page for the Indian specific context for the Bnei Baruch organisation.  (1 week ago)
 - [devhaver/readtes](https://github.com/devhaver/readtes) — Read the TES (1 week ago)
 
