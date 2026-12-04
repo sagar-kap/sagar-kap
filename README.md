@@ -4,11 +4,11 @@ I work with awesome people at [Weburz](https://github.com/weburz) to create usef
 
 #### 👷 What I'm working on
 
-- [devhaver/kabbalahindia.com](https://github.com/devhaver/kabbalahindia.com) — This is the landing page for the Indian specific context for the Bnei Baruch organisation.  (1 day ago)
+- [weburz/burzblog](https://github.com/weburz/burzblog) — The Burz Blog (1 day ago)
+- [weburz/carousel](https://github.com/weburz/carousel) — Drop-in carousels for Nuxt 4 that make YouTube, Instagram, and TikTok embeds behave. (1 day ago)
+- [devhaver/kabbalahindia.com](https://github.com/devhaver/kabbalahindia.com) — This is the landing page for the Indian specific context for the Bnei Baruch organisation.  (2 days ago)
 - [weburz/terox-templates](https://github.com/weburz/terox-templates) — Templates monorepo for Terox (1 week ago)
-- [weburz/burzblog](https://github.com/weburz/burzblog) — The Burz Blog (1 week ago)
 - [sagar-kap/sagarkapoor](https://github.com/sagar-kap/sagarkapoor) — Personal Blog on NuxtJS (1 week ago)
-- [devhaver/readtes](https://github.com/devhaver/readtes) — Read the TES (1 week ago)
 
 #### 📜 From the blog
 
