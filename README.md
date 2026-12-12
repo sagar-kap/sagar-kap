@@ -4,8 +4,8 @@ I work with awesome people at [Weburz](https://github.com/weburz) to create usef
 
 #### 👷 What I'm working on
 
-- [sagar-kap/frontend-photography](https://github.com/sagar-kap/frontend-photography) — A front end website for a photography shop. (4 days ago)
-- [weburz/burzblog](https://github.com/weburz/burzblog) — The Burz Blog (4 days ago)
+- [sagar-kap/frontend-photography](https://github.com/sagar-kap/frontend-photography) — A front end website for a photography shop. (today)
+- [weburz/burzblog](https://github.com/weburz/burzblog) — The Burz Blog (5 days ago)
 - [weburz/carousel](https://github.com/weburz/carousel) — Drop-in carousels for Nuxt 4 that make YouTube, Instagram, and TikTok embeds behave. (1 week ago)
 - [devhaver/kabbalahindia.com](https://github.com/devhaver/kabbalahindia.com) — This is the landing page for the Indian specific context for the Bnei Baruch organisation.  (1 week ago)
 - [weburz/terox-templates](https://github.com/weburz/terox-templates) — Templates monorepo for Terox (2 weeks ago)
