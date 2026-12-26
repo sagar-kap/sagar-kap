@@ -5,7 +5,7 @@ I work with awesome people at [Weburz](https://github.com/weburz) to create usef
 #### 👷 What I'm working on
 
 - [sagar-kap/dotfiles](https://github.com/sagar-kap/dotfiles) — Windows &#43; WSL dotfiles: a one-click update-all script with way too much rizz, a Starship prompt and a Windows Terminal config. (1 week ago)
-- [sagar-kap/frontend-photography](https://github.com/sagar-kap/frontend-photography) — A front end website for a photography shop. (1 week ago)
+- [sagar-kap/frontend-photography](https://github.com/sagar-kap/frontend-photography) — A front end website for a photography shop. (2 weeks ago)
 - [weburz/burzblog](https://github.com/weburz/burzblog) — The Burz Blog (2 weeks ago)
 - [weburz/carousel](https://github.com/weburz/carousel) — Drop-in carousels for Nuxt 4 that make YouTube, Instagram, and TikTok embeds behave. (3 weeks ago)
 - [devhaver/kabbalahindia.com](https://github.com/devhaver/kabbalahindia.com) — This is the landing page for the Indian specific context for the Bnei Baruch organisation.  (3 weeks ago)
